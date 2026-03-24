@@ -1,0 +1,61 @@
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    color: white;
+}
+
+.sidebar h4 {
+    color: white;
+    text-align: center;
+    margin: 20px 0;
+    padding-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 14px 25px;
+    color: #e5e7eb;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar a.active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.content {
+    margin-left: 240px;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* Specific background styles for different dashboards */
+.bg-student {
+    background: linear-gradient(180deg, #1e3a8a, #2563eb);
+}
+
+.bg-admin {
+    background: rgba(187, 0, 255, 0.979);
+}
+
+.bg-faculty {
+    background: linear-gradient(180deg, #0f172a, #1e3a8a);
+    animation: slideIn 0.7s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%)
+    }
+
+    to {
+        transform: translateX(0)
+    }
+}
